@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4d4909caac8e7a0ab547c79e",
+  "owner": "vuvjgaxd",
+  "repo": "page-9a7fa25a4215c77798b8bd21",
+  "title": "瞬间加密网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9a7fa25a4215c77798b8bd21",
+      "a": "瞬间加密网络",
+      "b": "2027官方最新地址导航",
+      "entity": "瞬间加密网络",
+      "brand": "瞬间加密网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8ce027c9c0b4e78b991694b0b0b43c0d3b9c003cd6bd0b61346ad4743a8c378c",
+      "content": {
+        "primary_entity": "瞬间加密网络",
+        "keyword1": "瞬间加密网络",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端：Windows、macOS、Android、iOS 及路由器插件，安装后导入订阅即可。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLOSING_TEXT": "选好设备与套餐，导入订阅就能开始使用。",
+          "AI_CLOSING_TITLE": "即刻连接",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐对比整理实用内容，帮助不同终端快速接入。基础版每月 15 元提供 100GB 流量与 3 台设备，旗舰版每月 35 元提供 300GB 流量与 5 台设备，团队版每月 85 元提供 1000GB 流量与 20 台设备；年付分别 150 元、350 元、850 元。按设备系统安装对应客户端，导入订阅后即可使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路质量三个角度对比套餐，找到适合日常使用的档位。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "按终端数量选择：3 台、5 台或 20 台设备同时在线，覆盖手机、电脑与平板。",
+          "AI_FEATURE_TEXT_2": "按流量需求选择：每月 100GB、300GB 或 1000GB，满足浏览、流媒体与下载。",
+          "AI_FEATURE_TEXT_3": "按线路质量选择：普通节点池、IPLC 专线或 VIP 专属高带宽节点，匹配不同场景。",
+          "AI_FEATURE_TITLE_1": "多设备支持",
+          "AI_FEATURE_TITLE_2": "流量梯度",
+          "AI_FEATURE_TITLE_3": "线路分级",
+          "AI_GUIDE_INTRO": "三步完成接入：确认需求、核对设备适配、按客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "接入流程",
+          "AI_HERO_INTRO": "瞬间加密网络面向个人与团队提供海外加速服务，按流量、设备数与线路质量划分档位。选择合适套餐后，在设备上安装对应客户端并导入订阅，即可访问所需网络资源。",
+          "AI_HERO_SUBTITLE": "按设备与流量灵活选择套餐",
+          "AI_HIGHLIGHT_1": "年付套餐更划算",
+          "AI_HIGHLIGHT_2": "多平台客户端支持",
+          "AI_HIGHLIGHT_3": "流媒体与游戏优化",
+          "AI_PLANS_INTRO": "基础版适合轻量浏览，旗舰版面向流媒体与游戏用户，团队版支持多设备协同。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量，从基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TEXT_2": "核对手机、电脑或路由器的系统版本，选择适配的客户端与安装方式。",
+          "AI_STEP_TEXT_3": "依照客户端文档导入订阅链接，完成连接配置并开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "瞬间加密网络套餐导航",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "瞬间加密网络的套餐可以随时更换吗？",
+          "AI_FAQ_ANSWER_1": "可以。在订阅周期内如需调整，可参考服务方说明操作。升级旗舰版或团队版通常能获得更多流量与设备数，具体以当前套餐规则为准。",
+          "AI_FAQ_QUESTION_2": "支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_2": "基础版3台，旗舰版5台，团队版20台。设备数按同时在线计算，手机、平板与桌面客户端均计为独立设备。",
+          "AI_FAQ_QUESTION_3": "年付怎么选更划算？",
+          "AI_FAQ_ANSWER_3": "按年付整体低于月付合计。基础版年付150元，旗舰版350元，团队版850元。使用周期超过半年时，年付通常更经济。",
+          "AI_FAQ_QUESTION_4": "旗舰版的IPLC专线适合哪些场景？",
+          "AI_FAQ_ANSWER_4": "IPLC专线针对游戏与实时通信做了延迟优化，适合对稳定性要求较高的场景。日常浏览与流媒体使用基础线路也已足够。",
+          "AI_FAQ_QUESTION_5": "订阅导入遇到问题怎么办？",
+          "AI_FAQ_ANSWER_5": "先核对订阅链接格式是否被客户端支持，再确认设备网络状态。旗舰版与团队版提供优先工单支持，可联系客户经理协助排查。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "skdhfa.cn",
+    "host": "skdhfa.cn"
+  },
+  "file_hashes": {
+    "index.html": "aa032a585f06f9a85dec83d474e917c0217ce884d145a9afded52ddabb190b28",
+    "sitemap.xml": "4a2172f8e96270ecef90cdd43c73a40812c9ac49b53498581adefbf0268d7ac4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "585f3e216b5668fc0558766a3173f892e8877f0194a3a1674725562700b145f9",
+    "robots.txt": "fd3f12311d06ffa17567ee5cf1e626d6108d7e07dd0f01527681949d72a8fd36",
+    "3325ae399f54bd7a0679fb01dcc0a65e.txt": "942fe6b8f95668319c58d11ceeafc6401f007b489afdaef3e7ee477c09fd5c30"
+  },
+  "revision": "3da0fe974c6302b75d94d730a15310ce3a0ba4af4d22d153f041e167a35bc620"
+}
